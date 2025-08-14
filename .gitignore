@@ -1,0 +1,74 @@
+# Node & Next.js
+node_modules/
+.next/
+.env
+.env.*
+package-lock.json
+yarn.lock
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env/
+
+# Selenium/ChromeDriver binaries and downloads
+scraper/chromedriver.exe
+scraper/chromedriver*
+scraper/chrome-*
+
+# VSCode and editor
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test/coverage
+coverage/
+*.log
+
+# Build
+/dist/
+/build/
+
+# Misc
+*.sqlite3
+*.db
+*.bak
+*.swp
+
+# Output and cache
+*.out
+*.cache
+
+# Personal or temp files
+*.local
+*.tmp
+*.temp
+
+# Python site-packages (if any local installs)
+scraper/.eggs/
+scraper/build/
+scraper/dist/
+scraper/*.egg-info/
+
+# Secrets
+secrets.*
+
+# Ignore environment and config secrets
+backend/.env
+frontend/.env
+scraper/.env
+
+# Ignore test artifacts
+*.test.js
+*.test.ts
+*.test.tsx
+
+# Ignore browser driver notices
+scraper/THIRD_PARTY_NOTICES.chromedriver
+

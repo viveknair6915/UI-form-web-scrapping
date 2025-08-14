@@ -1,0 +1,46 @@
+{
+  "steps": [
+    {
+      "step": 1,
+      "fields": [
+        {
+          "label": "Aadhaar Number",
+          "type": "text",
+          "name": "aadhaar",
+          "required": true,
+          "validation": "^[0-9]{12}$"
+        },
+        {
+          "label": "Name as per Aadhaar",
+          "type": "text",
+          "name": "aadhaar_name",
+          "required": true
+        },
+        {
+          "label": "Validate & Generate OTP",
+          "type": "button",
+          "name": "validate_otp"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "fields": [
+        {
+          "label": "PAN Number",
+          "type": "text",
+          "name": "pan",
+          "required": true,
+          "validation": "^[A-Za-z]{5}[0-9]{4}[A-Za-z]{1}$"
+        },
+        {
+          "label": "PIN Code",
+          "type": "text",
+          "name": "pincode",
+          "required": true,
+          "validation": "^[0-9]{6}$"
+        }
+      ]
+    }
+  ]
+}
